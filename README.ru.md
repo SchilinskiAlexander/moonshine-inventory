@@ -4,6 +4,8 @@
 
 Складской учет с **партиями** для магазина MoonShine (`schilinskialexander/moonshine-shop`), MoonShine v5 (Laravel 13).
 
+![moonshine-inventory: Снимок экрана 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-inventory/main/docs/images/inventory.png)
+
 ## Возможности
 
 - **Партии для каждого товара** (админ-панель: Склад → Складские остатки): номер партии, вариант, единица, остаток, минимальный остаток и

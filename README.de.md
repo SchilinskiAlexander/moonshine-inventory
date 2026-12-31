@@ -4,6 +4,8 @@
 
 Lagerverwaltung mit **Chargen** für den MoonShine-Shop (`schilinskialexander/moonshine-shop`), MoonShine v5 (Laravel 13).
 
+![moonshine-inventory: Bildschirmfoto 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-inventory/main/docs/images/inventory.png)
+
 ## Funktionen
 
 - **Chargen je Produkt** (Admin: Lager → Lagerbestand): Chargennummer, Variante, Einheit, Bestand, Meldebestand und

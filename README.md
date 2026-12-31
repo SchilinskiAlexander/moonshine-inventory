@@ -4,6 +4,8 @@
 
 Inventory management with **batches** for the MoonShine shop (`schilinskialexander/moonshine-shop`), MoonShine v5 (Laravel 13).
 
+![moonshine-inventory: Screenshot 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-inventory/main/docs/images/inventory.png)
+
 ## Features
 
 - **Batches per product** (admin: Inventory → Stock): batch number, variant, unit, stock, reorder level and
