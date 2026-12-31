@@ -1,0 +1,76 @@
+{
+    "name": "schilinskialexander/moonshine-inventory",
+    "description": "Inventory with batches, stock movements and article import for moonshine-shop",
+    "type": "library",
+    "keywords": [
+        "laravel",
+        "moonshine",
+        "inventory",
+        "stock",
+        "warehouse",
+        "shop"
+    ],
+    "homepage": "https://github.com/SchilinskiAlexander/moonshine-inventory",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Alexander Schilinski",
+            "email": "contact@schilinskialexander.com"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/SchilinskiAlexander/moonshine-inventory/issues",
+        "source": "https://github.com/SchilinskiAlexander/moonshine-inventory"
+    },
+    "require": {
+        "php": "^8.4",
+        "ext-zip": "*",
+        "ext-simplexml": "*",
+        "moonshine/moonshine": "^5.0",
+        "schilinskialexander/moonshine-shop": "^1.0"
+    },
+    "require-dev": {
+        "larastan/larastan": "^3.15",
+        "laravel/pint": "^1.27",
+        "orchestra/testbench": "^11.3",
+        "pestphp/pest": "^5.3",
+        "pestphp/pest-plugin-laravel": "^5.0",
+        "schilinskialexander/moonshine-analytics": "^1.0"
+    },
+    "suggest": {
+        "schilinskialexander/moonshine-analytics": "Low stock on the overview page"
+    },
+    "autoload": {
+        "psr-4": {
+            "SchilinskiAlexander\\MoonShineInventory\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "SchilinskiAlexander\\MoonShineInventory\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "SchilinskiAlexander\\MoonShineInventory\\Providers\\InventoryServiceProvider"
+            ]
+        },
+        "branch-alias": {
+            "dev-main": "1.x-dev"
+        }
+    },
+    "scripts": {
+        "test": "pest",
+        "lint": "pint",
+        "analyse": "phpstan analyse --memory-limit=1G"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
